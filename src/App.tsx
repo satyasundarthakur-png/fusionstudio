@@ -13,10 +13,12 @@ import Home from "@/pages/Home";
 import Studio from "@/pages/Studio";
 import Processing from "@/pages/Processing";
 import Results from "@/pages/Results";
+import Settings from "@/pages/Settings";
 
 const NAV_LINKS = [
   { to: "/", label: "Home" },
   { to: "/studio", label: "Studio" },
+  { to: "/settings", label: "Settings" },
 ];
 
 const THEME_KEY = "swarfusion_theme";
@@ -167,11 +169,18 @@ const resultsRoute = createRoute({
   component: Results,
 });
 
+const settingsRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: "/settings",
+  component: Settings,
+});
+
 const routeTree = rootRoute.addChildren([
   indexRoute,
   studioRoute,
   processingRoute,
   resultsRoute,
+  settingsRoute,
 ]);
 
 export const router = createRouter({ routeTree });
