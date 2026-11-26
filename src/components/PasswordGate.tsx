@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
 // Change the site password here.
-const SITE_PASSWORD = "SwarFusion@108";
+const SITE_PASSWORD = "umashankar";
 const SESSION_KEY = "swarfusion_unlocked";
 
 export default function PasswordGate({ children }: { children: ReactNode }) {
